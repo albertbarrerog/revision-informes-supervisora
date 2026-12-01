@@ -10,20 +10,17 @@ que le corresponden y revisa que nada se haya dañado. **No envía, no firma y n
 
 ## Instalar (una sola vez)
 
-**Paso 1.** Abra Claude Code. Copie esta línea, péguela en el chat y presione **Enter**. Espere a que diga
-que terminó (✔).
+**Paso 1.** Cierre Claude Code. Abra **PowerShell** (tecla Windows → escriba `PowerShell` → Enter).
 
-```
-/plugin marketplace add albertbarrerog/revision-informes-supervisora
-```
+**Paso 2.** Copie esta línea completa, péguela en PowerShell (clic derecho pega) y presione **Enter**:
 
-**Paso 2.** Copie esta otra línea, péguela y presione **Enter**. Espere el ✔.
-
-```
-/plugin install revision-informes-supervisora@revision-informes-supervisora
+```powershell
+claude plugin marketplace add albertbarrerog/revision-informes-supervisora; claude plugin install revision-informes-supervisora@revision-informes-supervisora
 ```
 
-**Paso 3.** Cierre Claude Code por completo y vuelva a abrirlo.
+Espere hasta ver: `✔ Successfully installed plugin: revision-informes-supervisora`. Cierre PowerShell.
+
+**Paso 3.** Abra Claude Code de nuevo.
 
 **Paso 4. Comprobar que quedó instalado.** En un chat nuevo escriba solo `/revision` (sin presionar Enter).
 Debe aparecer en la lista **revision-informes-supervisora**. Si aparece, quedó instalado.
@@ -40,8 +37,10 @@ que Claude use el método completo.)
 
 ## Actualizar (cuando le avisen que hay una versión nueva)
 
-```
-/plugin marketplace update revision-informes-supervisora
+En PowerShell:
+
+```powershell
+claude plugin marketplace update revision-informes-supervisora; claude plugin update revision-informes-supervisora@revision-informes-supervisora
 ```
 
 ## Qué pasa al usarlo
