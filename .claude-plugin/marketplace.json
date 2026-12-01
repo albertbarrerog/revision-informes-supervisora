@@ -1,0 +1,15 @@
+{
+  "name": "revision-informes-supervisora",
+  "owner": {
+    "name": "albertbarrerog"
+  },
+  "metadata": {
+    "description": "Skill de Claude Code para que la supervisora revise, devuelva o firme los informes mensuales de sus contratistas."
+  },
+  "plugins": [
+    {
+      "name": "revision-informes-supervisora",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "revision-informes-supervisora",
+  "description": "Revisión de informes mensuales de contratistas de prestación de servicios con criterio de supervisión: hallazgos por severidad, correo de devolución o aprobación, firma de la supervisora con auditoría independiente, re-revisión, ZIP de SECOP II y tablero de seguimiento.",
+  "version": "1.0.0",
+  "author": {
+    "name": "albertbarrerog",
+    "url": "https://github.com/albertbarrerog"
+  },
+  "homepage": "https://github.com/albertbarrerog/revision-informes-supervisora",
+  "repository": "https://github.com/albertbarrerog/revision-informes-supervisora",
+  "keywords": ["supervision", "informes", "contratistas", "secop", "siif"]
+}
