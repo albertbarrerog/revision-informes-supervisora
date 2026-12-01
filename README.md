@@ -10,17 +10,18 @@ que le corresponden y revisa que nada se haya dañado. **No envía, no firma y n
 
 ## Instalar (una sola vez)
 
-**Paso 1.** Cierre Claude Code. Abra **PowerShell** (tecla Windows → escriba `PowerShell` → Enter).
+**Paso 1.** Abra Claude Code. Copie este mensaje completo, péguelo en el chat y presione **Enter**:
 
-**Paso 2.** Copie esta línea completa, péguela en PowerShell (clic derecho pega) y presione **Enter**:
-
-```powershell
-claude plugin marketplace add albertbarrerog/revision-informes-supervisora; claude plugin install revision-informes-supervisora@revision-informes-supervisora
+```
+Instala el plugin revision-informes-supervisora ejecutando estos dos comandos en la terminal, uno después del otro, y dime si salió bien:
+claude plugin marketplace add albertbarrerog/revision-informes-supervisora
+claude plugin install revision-informes-supervisora@revision-informes-supervisora
 ```
 
-Espere hasta ver: `✔ Successfully installed plugin: revision-informes-supervisora`. Cierre PowerShell.
+**Paso 2.** Claude le pedirá permiso para ejecutar cada comando: elija **Sí / Permitir**. Espere a que le confirme
+que el plugin quedó instalado.
 
-**Paso 3.** Abra Claude Code de nuevo.
+**Paso 3.** Cierre Claude Code por completo y vuelva a abrirlo.
 
 **Paso 4. Comprobar que quedó instalado.** En un chat nuevo escriba solo `/revision` (sin presionar Enter).
 Debe aparecer en la lista **revision-informes-supervisora**. Si aparece, quedó instalado.
@@ -37,11 +38,15 @@ que Claude use el método completo.)
 
 ## Actualizar (cuando le avisen que hay una versión nueva)
 
-En PowerShell:
+Pegue en Claude Code:
 
-```powershell
-claude plugin marketplace update revision-informes-supervisora; claude plugin update revision-informes-supervisora@revision-informes-supervisora
 ```
+Actualiza el plugin revision-informes-supervisora ejecutando en la terminal:
+claude plugin marketplace update revision-informes-supervisora
+claude plugin update revision-informes-supervisora@revision-informes-supervisora
+```
+
+Después cierre y vuelva a abrir Claude Code.
 
 ## Qué pasa al usarlo
 
