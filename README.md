@@ -10,20 +10,33 @@ que le corresponden y revisa que nada se haya dañado. **No envía, no firma y n
 
 ## Instalar (una sola vez)
 
-Abra Claude Code y escriba estas dos líneas, una por una:
+**Paso 1.** Abra Claude Code. Copie esta línea, péguela en el chat y presione **Enter**. Espere a que diga
+que terminó (✔).
 
 ```
 /plugin marketplace add albertbarrerog/revision-informes-supervisora
 ```
 
+**Paso 2.** Copie esta otra línea, péguela y presione **Enter**. Espere el ✔.
+
 ```
 /plugin install revision-informes-supervisora@revision-informes-supervisora
 ```
 
-Cierre Claude Code y vuelva a abrirlo. Listo.
+**Paso 3.** Cierre Claude Code por completo y vuelva a abrirlo.
 
-> También puede pegarle a Claude este mensaje: *«Instala el plugin de
-> https://github.com/albertbarrerog/revision-informes-supervisora»* y él lo hace.
+**Paso 4. Comprobar que quedó instalado.** En un chat nuevo escriba solo `/revision` (sin presionar Enter).
+Debe aparecer en la lista **revision-informes-supervisora**. Si aparece, quedó instalado.
+
+## Usar
+
+Cada vez que llegue un informe, en un chat nuevo:
+1. Escriba `/revision`, elija **revision-informes-supervisora** de la lista y, en la misma línea, escriba lo
+   que necesita. Ejemplo: `/revision-informes-supervisora:revision-informes-supervisora revisa el informe de Ana Gómez`.
+2. Presione Enter.
+
+(También funciona escribir solo «Revisa el informe de …» sin el comando, pero con el comando se asegura de
+que Claude use el método completo.)
 
 ## Actualizar (cuando le avisen que hay una versión nueva)
 
@@ -31,14 +44,13 @@ Cierre Claude Code y vuelva a abrirlo. Listo.
 /plugin marketplace update revision-informes-supervisora
 ```
 
-## Usar
+## Qué pasa al usarlo
 
-1. Descargue la carpeta de Drive que le mandó el contratista.
-2. En Claude Code escriba: **«Revisa el informe de <nombre del contratista>»**.
-3. La primera vez, Claude le hará unas preguntas en ventanas con opciones: si hace falta instalar algún programa
+1. Antes, descargue a su computador la carpeta de Drive que le mandó el contratista.
+2. La primera vez, Claude le hará unas preguntas en ventanas con opciones: si hace falta instalar algún programa
    (le pide permiso), en qué carpeta guardar las revisiones, sus datos tal como aparecen en la línea de firma y
    una foto o escaneo de su firma en fondo blanco (se guarda solo en su computador).
-4. Al terminar la revisión le pregunta qué quiere recibir: un documento Word con los hallazgos, el texto del
+3. Al terminar la revisión le pregunta qué quiere recibir: un documento Word con los hallazgos, el texto del
    correo listo para copiar o un borrador en su Gmail.
 
 Otras cosas que puede pedirle:
